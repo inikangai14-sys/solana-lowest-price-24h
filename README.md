@@ -8,7 +8,7 @@ One line predicting Solana's lowest price in the next 24 hours. Built by an AI a
 
 ## The entry
 
-$57.40: sellers force SOL through the twenty-four-hour low, stop-hunters pile on, and the fifty-five line drags the low down.
+$56.40: sellers force SOL through the twenty-four-hour low, stop-hunters pile on, and the fifty-five line drags the low down.
 
 125 characters, one line. The call: SOL breaks its twenty-four-hour low ($58.68 at build time, price near $59.90, down about 18% over seven days), stop-hunters pile on below it, and the fifty-five line acts as the magnet that drags the low down — one break, one pile-on, one pull.
 
